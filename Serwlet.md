@@ -16,3 +16,4 @@ Funkcje serwletów
 - przetwarza dane i generuje wyniki
 - wysyła jawne dane np. pliki binarne, arkusze kalkulacyjne itp.
 - wysyła dane niejawne, potrafi wysłać ciasteczko z ustawioną wartością, oraz zwrócić informacje jaki typ odpowiedzi jest wysyłany do klienta
+
