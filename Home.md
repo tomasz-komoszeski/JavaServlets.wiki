@@ -1,1 +1,2 @@
-Welcome to the JavaServlets wiki!
+Witaj w przewodniku po Serwletach! 
+
