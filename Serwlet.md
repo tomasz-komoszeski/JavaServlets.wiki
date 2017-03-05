@@ -7,12 +7,12 @@ Cechy serwletów:
 - Mają dostęp do całego API Javy w tym JDBC
 - Pośredniczą pomiędzy aplikacjami np. klientem HTTP i serwerem.
 
+![Miejsce Serwletu w aplikacji webowej](https://www.tutorialspoint.com/servlets/images/servlet-arch.jpg)
+
+
 Funkcje serwletów
 - zaczytuje jawne dane przesyłane przez klienta , dotyczy to danych przesyłanych za pomocą formularzy HTML , apletów lub przez inny program klienta HTTP
 - czyta niejawne dane HTTP przesyłane przez klienta (przeglądarki internetowe ) np. ciasteczka, systemy kompresji, które są znane przeglądarkom itp.
 - przetwarza dane i generuje wyniki
 - wysyła jawne dane np. pliki binarne, arkusze kalkulacyjne itp.
 - wysyła dane niejawne, potrafi wysłać ciasteczko z ustawioną wartością, oraz zwrócić informacje jaki typ odpowiedzi jest wysyłany do klienta
-
-Na poniższym zdjęciu zostało ukazana dokładne miejsce serwletu w aplikacji webowej.
-![Miejsce Serwletu w aplikacji webowej](https://www.tutorialspoint.com/servlets/images/servlet-arch.jpg)
