@@ -16,9 +16,3 @@ Funkcje serwletów
 - przetwarza dane i generuje wyniki
 - wysyła jawne dane np. pliki binarne, arkusze kalkulacyjne itp.
 - wysyła dane niejawne, potrafi wysłać ciasteczko z ustawioną wartością, 
-
-# Fazy życia serwletu i Interfejs Servlet
-Cykl życia serwletów jest związany z trzema metodami. Są to: init(), service() i destroy(). Metody
-te są zaimplementowane niemal we wszystkich serwletach i wywoływane przez serwer w określonych sytuacjach. Każdy serwlet musi implementować interfejs o nazwie **Servlet**, którego zadaniem jest zarządzanie cyklem życia serwletu.
-
-
