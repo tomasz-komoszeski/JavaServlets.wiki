@@ -16,6 +16,6 @@ Witaj w przewodniku po Serwletach!
 - http://www.codejava.net/java-ee/servlet
 - https://www.tutorialspoint.com/servlets/servlets_overview.htm
 - http://wazniak.mimuw.edu.pl/images/c/cf/AWWW-1st3.6-w05.tresc-1.0kolor.pdf
-- https://www.jetbrains.com/help/idea/2016.1/developing-a-java-ee-application.html#d123931e37
-- https://www.jetbrains.com/help/idea/2016.3/defining-application-servers-in-intellij-idea.html
-- https://www.youtube.com/watch?v=licQZlIenAk
+- [Tworzenie aplikacji Java EE w Intelijea] (https://www.jetbrains.com/help/idea/2016.1/developing-a-java-ee-application.html#d123931e37)
+- [Dodawanie serwera aplikacji Intelijea] (https://www.jetbrains.com/help/idea/2016.3/defining-application-servers-in-intellij-idea.html)
+- [Tworzenie prostej aplikacji z serwletami i jsp] (https://www.youtube.com/watch?v=licQZlIenAk)
