@@ -21,3 +21,11 @@ tworzy jej obiekt (tzw. obiekt serwletu).
 4. Serwer aplikacji wywołuje metodę doGet() obiektu serwletu. Dokument będący wynikiem działania
 metody doGet() jest przekazywany klientowi HTTP. Obsługa żądania została zakończona.
 
+Po zakończeniu obsługi żądania HTTP obiekt serwletu pozostaje w pamięci operacyjnej. W związku z tym,
+podczas obsługi kolejnych żądań nie jest konieczne pobieranie klasy serwletu z dysku ani tworzenie jej
+nowego obiektu. Kolejne żądania nie powodują też wykonania metody init(), a jedynie doGet().
+Obiekt serwletu zwykle pozostaje w pamięci operacyjnej aż do zatrzymania serwera aplikacji. W chwili
+usuwania obiektu serwletu z pamięci operacyjnej wykonywana jest jego metoda destroy().
+Metody init() i destroy() służą zwykle do realizacji zadań inicjacyjnych i końcowych, np.
+nawiązanie/rozłączenie połączenia z bazą danych, odczyt plików konfiguracyjnych, otwarcie/zamknięcie
+pliku dziennika.
