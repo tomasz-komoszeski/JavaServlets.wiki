@@ -15,3 +15,15 @@ Funkcje serwletów
 - przetwarza dane i generuje wyniki
 - wysyła jawne dane np. pliki binarne, arkusze kalkulacyjne itp.
 - wysyła dane niejawne, potrafi wysłać ciasteczko z ustawioną wartością, 
+
+
+Serwlety Java to technologia implementacyjna wchodząca w skład obszernej dystrybucji Java Platform,
+Enterprise Edition (Java EE, dawniej J2EE). Serwlet Java jest programem Java umiejscowionym po stronie
+serwera HTTP, służącym do automatycznego generowania dokumentów (np. HTML) stanowiących
+odpowiedzi na żądania HTTP. Serwlety Java wymagają dedykowanego środowiska uruchomieniowego
+nazywanego serwerem aplikacji Java EE, który odpowiada m.in. za zarządzanie pamięcią operacyjną,
+kontrolę dostępu, komunikację z bazami danych, itp. Przykładami serwerów Java EE są: BEA Weblogic
+(www.beasys.com), Borland Visibroker (www.borland.com), Caucho Resin (www.caucho.com), JBOSS
+(www.jboss.org), IBM WebSphere (www.ibm.com), Jakarta Tomcat (jakarta.apache.org), Oracle
+Application Server (www.oracle.com), Orion (www.orionserver.com), Sun Java Web Server
+(www.sun.com), W3 Jigsaw (www.w3.org), itd.
