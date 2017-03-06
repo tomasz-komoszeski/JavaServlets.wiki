@@ -23,5 +23,7 @@ serwera HTTP, służącym do automatycznego generowania dokumentów (np. HTML) s
 odpowiedzi na żądania HTTP. Serwlety Java wymagają dedykowanego środowiska uruchomieniowego
 nazywanego serwerem aplikacji Java EE, który odpowiada m.in. za zarządzanie pamięcią operacyjną,
 kontrolę dostępu, komunikację z bazami danych, itp. Przykładami serwerów Java EE są: 
-- [Tomcat] (www.tomcat.apache.org), 
-- [Jboss] (https://pl.wikipedia.org/wiki/JBoss_Application_Server)
+- Tomcat
+- GlassFisch
+- Jboss
+- WebLogic
