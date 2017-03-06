@@ -1,4 +1,3 @@
-# Fazy życia serwletu
 Cykl życia serwletów jest związany z trzema metodami. Są to: 
 - init() - metoda, w której serwlet jest inicjializowany i tworzona jest instancja obiektu klasy HttpServlet lub innej implementującej interfejs Servlet 
 - service() - metoda, w której obsługiwane są żądania serwletu. 
