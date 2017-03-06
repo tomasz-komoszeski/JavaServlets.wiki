@@ -53,3 +53,22 @@ Ten prosty Serwlet w metodzie service pobiera parametry z żądania i jako odpow
     </servlet-mapping>
 </web-app>
 ```
+
+Implementacja serwletu Java polega na utworzeniu klasy dziedziczącej z klasy bibliotecznej
+javax.servlet.http.HttpServlet i zaimplementowaniu w niej co najmniej jednej z następujących metod:
+
+• public void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException,
+IOException
+
+• public void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException,
+IOException
+oraz opcjonalnie:
+
+• public void init(ServletConfig config) throws ServletException
+
+• public void destroy()
+
+Metoda doGet() jest wywoływana w odpowiedzi na żądanie HTTP typu GET. Metoda doPost() jest
+wywoływana w odpowiedzi na żądanie HTTP typu POST. Metoda init() jest wywoływana w chwili
+ładowania serwletu do pamięci operacyjnej serwera aplikacji. Metoda destroy() jest wywoływana w chwili
+usuwania serwletu z pamięci operacyjnej serwera aplikacji
