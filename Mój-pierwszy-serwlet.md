@@ -71,7 +71,7 @@ oraz opcjonalnie:
 ```java
 package com.example.servlet;
 
-import javax.servlet.ServletConfig;
+
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
@@ -88,8 +88,11 @@ public class LoginServlet extends HttpServlet {
     private static final String CONTENT_TYPE = "text/html; charset=windows-1250";
     private int licznik = 0;
 
+
+
     /**Process the HTTP doGet request.
      */
+    @Override
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
         String nazwa = "";
         String haslo = "";
@@ -121,6 +124,7 @@ public class LoginServlet extends HttpServlet {
 
     /**Process the HTTP doPost request.
      */
+    @Override
     public void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
         String nazwa = "";
         String haslo = "";
@@ -145,7 +149,20 @@ public class LoginServlet extends HttpServlet {
         out.println("</body></html>");
         out.close();
     }
+
+    @Override
+    public void init() throws ServletException {
+        //inicjalizacja serwletu
+        super.init();
+    }
+
+    @Override
+    public void destroy() {
+        //kasowanie instancji serwletu
+        super.destroy();
+    }
 }
+
 ```
 Metoda doGet() jest wywoływana w odpowiedzi na żądanie HTTP typu GET. Metoda doPost() jest
 wywoływana w odpowiedzi na żądanie HTTP typu POST. Metoda init() jest wywoływana w chwili
