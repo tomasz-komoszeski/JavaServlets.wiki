@@ -9,11 +9,15 @@ Klasa serwletu jest ładowana do pamięci tylko raz, przy starcie kontenera webo
 Po zakończeniu pracy serwletu wywoływana jest metoda destroy() zwalniająca zasoby alokowane przez uruchomiony serwlet.
 
 W skrócie:
+
 1. Klient HTTP przekazuje żądanie HTTP do serwera HTTP. Żądanie jest kierowane do serwera aplikacji
 Java EE.
+
 2. Serwer aplikacji analizuje adres URL żądania HTTP, pobiera z dysku klasę wskazanego serwletu i
 tworzy jej obiekt (tzw. obiekt serwletu).
+
 3. Serwer aplikacji wywołuje metodę init() obiektu serwletu.
+
 4. Serwer aplikacji wywołuje metodę doGet() obiektu serwletu. Dokument będący wynikiem działania
 metody doGet() jest przekazywany klientowi HTTP. Obsługa żądania została zakończona.
 
