@@ -34,4 +34,5 @@ public class BaseServlet extends GenericServlet {
     }
 }
 ```
+
 Ten prosty Serwlet w metodzie service pobiera parametry z żądania i jako odpowiedź wysyła dokument http, w którym zapisaliśmy poszczególne parametry żądania oraz jego wartości. 
