@@ -24,6 +24,6 @@ odpowiedzi na żądania HTTP. Serwlety Java wymagają dedykowanego środowiska u
 nazywanego serwerem aplikacji Java EE, który odpowiada m.in. za zarządzanie pamięcią operacyjną,
 kontrolę dostępu, komunikację z bazami danych, itp. Przykładami serwerów Java EE są: BEA Weblogic
 (www.beasys.com), Borland Visibroker (www.borland.com), Caucho Resin (www.caucho.com), JBOSS
-(www.jboss.org), IBM WebSphere (www.ibm.com), Jakarta Tomcat (jakarta.apache.org), Oracle
+(www.jboss.org), IBM WebSphere (www.ibm.com), Jakarta Tomcat (http://tomcat.apache.org/), Oracle
 Application Server (www.oracle.com), Orion (www.orionserver.com), Sun Java Web Server
 (www.sun.com), W3 Jigsaw (www.w3.org), itd.
