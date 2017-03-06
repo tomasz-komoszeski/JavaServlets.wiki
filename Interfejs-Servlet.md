@@ -1,4 +1,3 @@
-# Interfejs Servlet:
 ```java
 public interface Servlet {
     void init(ServletConfig var1) throws ServletException;
