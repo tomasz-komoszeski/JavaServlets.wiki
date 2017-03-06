@@ -10,3 +10,4 @@ Witaj w przewodniku po Serwletach!
 2. [Cykl życia serwletu.](https://github.com/tomasz-komoszeski/JavaServlets/wiki/Cykl-%C5%BCycia-Servletu)
 3. [Interfejs Servlet](https://github.com/tomasz-komoszeski/JavaServlets/wiki/Interfejs-Servlet)
 4. [Pierwszy serwlet] (https://github.com/tomasz-komoszeski/JavaServlets/wiki/Pierwszy-serwlet)
+5. [HttpResponse i HttpRequest] (https://github.com/tomasz-komoszeski/JavaServlets/wiki/HttpResponse-i-HttpRequest)
