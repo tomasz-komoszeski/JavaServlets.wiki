@@ -35,4 +35,21 @@ public class BaseServlet extends GenericServlet {
 }
 ```
 
-Ten prosty Serwlet w metodzie service pobiera parametry z żądania i jako odpowiedź wysyła dokument http, w którym zapisaliśmy poszczególne parametry żądania oraz jego wartości. 
+Ten prosty Serwlet w metodzie service pobiera parametry z żądania i jako odpowiedź wysyła dokument http, w którym zapisaliśmy poszczególne parametry żądania oraz jego wartości. By serwlet był poprawnie stworzony przez kontener serwletu, należy odpowiednio go zmapować:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+    <servlet>
+        <servlet-name>BaseServlet</servlet-name>
+        <servlet-class>com.example.servlet.BaseServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BaseServlet</servlet-name>
+        <url-pattern>/baseServlet</url-pattern>
+    </servlet-mapping>
+</web-app>
+```
