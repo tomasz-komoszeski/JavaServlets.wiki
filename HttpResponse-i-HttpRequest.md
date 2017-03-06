@@ -1,3 +1,4 @@
+# HttpRequest
 Obiekt request implementuje metody zgodnie z interfejsem HttpServletRequest. Najważniejsze z nich
 zostały przedstawione na slajdzie. Ich znaczenie jest następujące:
 
@@ -16,6 +17,7 @@ dalszej części wykładu),
 
 • String getRemoteAddr() - zawiera adres IP komputera, z którego pochodzi żądanie HTTP.
 
+# HttpResponse
 Drugim argumentem metody doGet() lub doPost() jest obiekt response, reprezentujący odpowiedź HTTP.
 Obiekt reponse implementuje metody zgodne z interfejsem HttpServletResponse. Najważniejsze z nich
 zostały przedstawione na slajdzie. Ich znaczenie jest następujące:
