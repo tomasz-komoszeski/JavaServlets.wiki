@@ -1,7 +1,8 @@
 Witaj w przewodniku po Serwletach!
 
-Do pobrania:
+#Na skróty:
 - [Serwer aplikacji Tomcat ] (http://ftp.ps.pl/pub/apache/tomcat/tomcat-9/v9.0.0.M17/bin/apache-tomcat-9.0.0.M17.zip)
+- [Dokumentacja javax.servlet] (https://docs.oracle.com/javaee/7/api/javax/servlet/package-summary.html)
 - [Dokumentacja javax.servlet.http] (https://docs.oracle.com/javaee/7/api/javax/servlet/http/package-summary.html)
 
 # Spis treści:
